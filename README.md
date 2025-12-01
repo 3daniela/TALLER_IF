@@ -1,5 +1,6 @@
 
  class Main {
+ 
     public static void main(String[] args) {
 
         Scanner cine;
@@ -101,7 +102,7 @@ class descuento {
             System.out.println("No aplica envío gratis.");
         }
     }
-}
+
        
 
 
@@ -338,8 +339,8 @@ class Evento {
                 System.out.println("No hay cupos disponibles.");
             }
         }
-    }
-}
+    
+
 
 
 
@@ -454,7 +455,6 @@ class Validacion {
 
 
     }
-}
 
 
 
@@ -478,7 +478,7 @@ class Bateria {
             System.out.println("Nivel alto");
         }
     }
-}
+
 
 
 
